@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+AND gate is connected to input a and b. It is then connected to an ouput that is connected to the LED.
 
 ## How to test
 
-Explain how to use your project
+Flip the first and second switch on and off and go through all possible combinaions to get a reaction in the LED.
 
 ## External hardware
 
